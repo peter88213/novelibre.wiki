@@ -35,6 +35,6 @@ you may want to apply the changed style in your *novelibre* default export templ
    
    ![Screenshot](images/export_options03.png) 
    
-Finished. 
+Done. 
    
    
