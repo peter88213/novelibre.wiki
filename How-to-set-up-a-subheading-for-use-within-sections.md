@@ -1,7 +1,10 @@
+> [!NOTE]
+> The following requires novelibre 5.44+
+
 Let's imagine we want to have subheadings within a section that are centered, underlined, and spaced apart from the following text. 
 To do this, we will set up the paragraph format *Heading 5* accordingly. 
 
-> [!NOTE]
+> [!TIP]
 > This method can also be used to create specially formatted paragraphs that do
 > not necessarily serve as headings. However, please keep in mind that this only works
 > with the paragraph styles *Heading 5* to *Heading 9*.
