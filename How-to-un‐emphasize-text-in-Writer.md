@@ -8,9 +8,9 @@ Now select the text passage to de-emphasize.
 
 ![LibreOffice screenshot](images/de_emphasizing02.png)
 
-- With **OpenOffice Writer**, just press `Ctrl-M`.
+- With **OpenOffice** *Writer*, just press `Ctrl`-`M`.
 
-- With **LibreOffice Writer** open the **Styles navigator** (`F11`) and select **Character Styles**.
+- With **LibreOffice** *Writer* open the **Styles navigator** (`F11`) and select **Character Styles**.
 
   ![LibreOffice screenshot](images/de_emphasizing03.png)
  
