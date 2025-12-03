@@ -16,11 +16,11 @@ To do this, we will set up the paragraph format *Heading 5* accordingly.
 
    ![LibreOffice Writer screenshot](images/subheading01.png)
 
-3. Right-click on *Heading 5* and select **Edit Style**. Then click on the **Apply** button. 
+3. Right-click on *Heading 5* and select **Edit Style**.
    
    ![LibreOffice Writer screenshot](images/subheading02.png)
    
-4. Open the **Font Effects** tab and choose the **Underlining** style you like.
+4. Open the **Font Effects** tab and choose the **Underlining** style you like. Then click on the **Apply** button. 
    
    ![LibreOffice Writer screenshot](images/subheading03.png)
 
