@@ -20,6 +20,6 @@ Now select the text passage to de-emphasize.
 
 ## Using the *emph* toolbar
 
-If you have the [emph](https://peter88213.github.io/emph/) extension installed, just klick on the **D** button. 
+If you have the [emph](https://peter88213.github.io/emph/) extension installed, just klick on the **D** toolbar button. 
 
 ![LibreOffice screenshot](images/de_emphasizing05.png)
