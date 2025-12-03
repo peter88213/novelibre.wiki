@@ -14,7 +14,7 @@ By default, strongly emphasized text is displayed in capital letters, as is cust
    
    ![Screenshot](images/lo_strong03.png) 
 
-5. In the **Font** tag, ignore the **Font** setting, just change the **Style** to bold. 
+5. In the **Font** tag, ignore the **Font** setting, just change the **Style** to *Bold*. 
    
    ![Screenshot](images/lo_strong04.png) 
 
