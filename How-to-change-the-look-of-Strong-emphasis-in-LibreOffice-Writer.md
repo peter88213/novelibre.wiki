@@ -1,6 +1,6 @@
 By default, strongly emphasized text is displayed in capital letters, as is customary in book printing. Here I show you how you can change this if, for example, you prefer bold type for working on screen.
 
-1. Open the Style navigator, e.g. with `F11`. 
+1. Open the **Styles** navigator, e.g. with `F11`. 
 
 2. Select the **Character styles** list.
    
