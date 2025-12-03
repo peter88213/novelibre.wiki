@@ -24,16 +24,16 @@ you may want to apply the changed style of your working dokument as a default ex
 
 6. Save your work document and open *novelibre*. Go to **Export** > **Options**. 
    
-   ![Screenshot](images/export_options_01.png) 
+   ![Screenshot](images/export_options01.png) 
 
 7. In the **"Export" options** dialog, click on **Select document template**. 
    
-   ![Screenshot](images/export_options_02.png) 
+   ![Screenshot](images/export_options02.png) 
 
 8. In the file selection dialog, make make sure you select the correct file extension, 
    depending on whether you want to use a template file or a text document as a template.
    
-   ![Screenshot](images/export_options_03.png) 
+   ![Screenshot](images/export_options03.png) 
    
 9. Double-click on the document where you have redefined the *Strong emphasis* style. Finished. 
    
