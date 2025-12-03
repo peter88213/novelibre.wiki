@@ -6,7 +6,7 @@ By default, strongly emphasized text is displayed in capital letters, as is cust
    
    ![Screenshot](images/lo_strong01.png) 
 
-3. Right-Click on *Strong emphasis* and select **Edit Style**. 
+3. Right-Click on *Strong Emphasis* and select **Edit Style**. 
    
    ![Screenshot](images/lo_strong02.png) 
 
@@ -20,7 +20,7 @@ By default, strongly emphasized text is displayed in capital letters, as is cust
 
 Now the Style is redefined in your current document. 
 To ensure that everything is retained for future work sessions,
-you may want to apply the changed style of your working dokument as a default export template. 
+you may want to apply the changed style in your *novelibre* default export template. 
 
 6. Save your work document and open *novelibre*. Go to **Export** > **Options**. 
    
