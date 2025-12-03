@@ -1,0 +1,1 @@
+[novelibre user guide](https://peter88213.github.io/nvhelp-en/)
