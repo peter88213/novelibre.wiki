@@ -18,7 +18,9 @@ By default, strongly emphasized text is displayed in capital letters, as is cust
    
    ![Screenshot](images/lo_strong04.png) 
 
-Now the Style is redefined in your current document. To ensure that everything is retained for future work sessions,
+Now the Style is redefined in your current document. 
+To ensure that everything is retained for future work sessions,
+you may want to apply the changed style of your working dokument as a default export template. 
 
 6. Save your work document and open *novelibre*. Go to **Export** > **Options**. 
    
