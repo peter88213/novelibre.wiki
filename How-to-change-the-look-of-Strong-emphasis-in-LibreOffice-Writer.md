@@ -30,7 +30,7 @@ you may want to apply the changed style in your *novelibre* default export templ
    
    ![Screenshot](images/export_options02.png) 
 
-8. In the file selection double-click on the document where you have redefined the 
+8. In the file selection **Open** the document for which you have redefined the 
    *Strong emphasis* style. 
    
    ![Screenshot](images/export_options03.png) 
