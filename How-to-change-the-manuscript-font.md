@@ -1,7 +1,7 @@
 As mentioned in the user manual, the manuscript created by *novelibre* has a layout with 30 lines per page of up to 60 fixed-width characters each. That fits the "standard manuscript format" which is widely used to provide an overview of the total number of pages of a work to be printed.
 Below, I will show you how to change the default font to improve your screen experience. In this example, I change the font from Courier New to Sitka Text under Windows.
 
-1. Open the **Styles** navigator, e.g. with `F11`. Right-click on *Default Paragraph Style* and select **Edit Style**.
+1. Open the **Styles** navigator with `F11`. Right-click on *Default Paragraph Style* and select **Edit Style**.
 
    ![LibreOffice Writer screenshot](images/base_font01.png)
 
