@@ -5,10 +5,9 @@ To do this, we will set up the paragraph format *Heading 5* accordingly.
    This assigns the paragraph style *Heading 5*.
    By default, the paragraph is centered but does not have any additional formatting.
 
-   ![LibreOffice Writer screenshot](images/subheading01.png)
-
 2. Open the **Styles** navigator, e.g. with `F11`. The **Paragraph styles** list should show up by default.
 
+   ![LibreOffice Writer screenshot](images/subheading01.png)
 
 3. Right-click on *Heading 5* and select **Edit Style**. Then click on the **Apply** button. 
    
