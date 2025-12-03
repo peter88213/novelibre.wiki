@@ -30,11 +30,11 @@ you may want to apply the changed style in your *novelibre* default export templ
    
    ![Screenshot](images/export_options02.png) 
 
-8. In the file selection dialog, make make sure you select the correct file extension, 
-   depending on whether you want to use a template file or a text document as a template.
+8. In the file selection double-click on the document where you have redefined the 
+   *Strong emphasis* style. 
    
    ![Screenshot](images/export_options03.png) 
    
-9. Double-click on the document where you have redefined the *Strong emphasis* style. Finished. 
+Finished. 
    
    
