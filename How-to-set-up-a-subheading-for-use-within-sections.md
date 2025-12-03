@@ -1,6 +1,13 @@
 Let's imagine we want to have subheadings within a section that are centered, underlined, and spaced apart from the following text. 
 To do this, we will set up the paragraph format *Heading 5* accordingly. 
 
+> [!NOTE]
+> This method can also be used to create specially formatted paragraphs that do
+> not necessarily serve as headings. However, please keep in mind that this only works
+> with the paragraph styles *Heading 5* to *Heading 9*.
+> The other heading styles are used to create new chapters or sections while writing. 
+
+
 1. To quickly see the result, set the cursor on a line to be such a subheading and press `Ctrl`-`5`. 
    This assigns the paragraph style *Heading 5*.
    By default, the paragraph is centered but does not have any additional formatting.
@@ -43,10 +50,4 @@ you may want to apply the changed style in your *novelibre* default export templ
    ![Screenshot](images/export_options03.png) 
    
 Done. 
-
-> [!NOTE]
-> This method can also be used to create specially formatted paragraphs that do
-> not necessarily serve as headings. However, please keep in mind that this only works
-> with the paragraph styles *Heading 5* to *Heading 9*.
-> The other heading styles are used to create new chapters or sections while writing. 
 
