@@ -2,7 +2,7 @@ By default, strongly emphasized text is displayed in capital letters, as is cust
 
 1. Open the Style navigator, e.g. with `F11`. 
 
-2. Select Character styles list.
+2. Select the **Character styles** list.
    
    ![Screenshot](images/lo_strong01.png) 
 
