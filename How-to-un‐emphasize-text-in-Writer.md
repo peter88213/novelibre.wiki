@@ -15,7 +15,7 @@ Now select the text passage to de-emphasize.
   
   ![LibreOffice screenshot](images/de_emphasizing06.png)
   
-  If the *Formatting (Styles)* toolbar is enabled, just klick on the **A** toolbar button. 
+  If the **Formatting (Styles)** toolbar is enabled, just klick on the **A** toolbar button. 
   
   Alternatively, open the **Styles navigator** with `F11`, select **Character Styles**,
   and double-click on **No Character Style**.
