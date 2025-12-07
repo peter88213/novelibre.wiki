@@ -16,7 +16,7 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
    ![LibreOffice screenshot](images/wip02.png)
 ---
 
-3. Now we insert section dividers. 
+3. Now let's identify the sections in order to insert section dividers. 
 
    ![LibreOffice screenshot](images/wip03.png)
 
