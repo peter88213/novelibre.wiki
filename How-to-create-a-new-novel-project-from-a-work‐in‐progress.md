@@ -24,7 +24,7 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
    ![LibreOffice screenshot](images/wip04.png)
 
-   If you have the [novelibre-tools](https://github.com/peter88213/novelibre-tools/) extension installed, you can use the command **Insert > Section Divider**. On the Englisch user interface, the keyboard shortcut is `Alt`-`I`-`E`. 
+   If you have the [novelibre-tools](https://github.com/peter88213/novelibre-tools/) extension installed, you can use the command **Insert > Section Divider**. On the English user interface, the keyboard shortcut is `Alt`-`I`-`E`. 
 
    ![LibreOffice screenshot](images/wip05.png)
 
