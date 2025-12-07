@@ -8,10 +8,13 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
    ![LibreOffice screenshot](images/wip01.png)
 
+---
+
 2. In order for *novelibre* to recognize the ODT document as a work in progress (and not confuse it with an outline), we must now ensure that the paragraph style **Heading 3** does not appear. However, in the style bar we see *Heading 3*. We need to replace this style with another one, regardless of where it appears. 
 
 
    ![LibreOffice screenshot](images/wip02.png)
+---
 
 3. Now we insert section dividers. 
 
@@ -25,9 +28,13 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
    ![LibreOffice screenshot](images/wip05.png)
 
+---
+
 4. If you want typographic quotation marks, apostrophes, dashes, and ellipses, but have not considered them when entering text, you can now convert them using the [curly](https://peter88213.github.io/curly/) extension in your language. 
 
    ![LibreOffice screenshot](images/wip07.png)
+
+---
 
 5. That should complete the preparations. Now let's open novelibre and select **File >> New >> Create from ODT...**
 
@@ -42,13 +49,19 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
    ![novelibre screenshot](images/wip10.png)
 
+---
+
 6. Now we fill out the index card in the book properties, set up automatic chapter numbering, and check **Log writing progress** so that we can see the editing history later using the [nv_progress](https://github.com/peter88213/nv_progress/) plugin. 
 
    ![novelibre screenshot](images/wip11.png)
 
+---
+
 7. In our example, we have the first chapter as a prologue, which should not be numbered. Therefore, we now select this chapter and check the box **Do not auto-number this chapter**. We also take this opportunity to enter a synopsis in the index card. 
 
    ![novelibre screenshot](images/wip12.png)
+
+---
 
 8. That's it! Now save it...
 
@@ -61,6 +74,8 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
    Here it is. Note the invisible section headings, which you can use to navigate directly to the sections via the Navigator. If you change the section titles in *novelibre* later, they will appear in the navigator after the manuscript has been re-exported. 
 
    ![LibreOffice screenshot](images/wip15.png)
+
+---
 
 9. You can now delete the source document, as it will be overwritten by the final manuscript document as soon as you export it. 
    So if you want to keep your source document, it is better to move it elsewhere, into a subfolder or to a zip archive. 
