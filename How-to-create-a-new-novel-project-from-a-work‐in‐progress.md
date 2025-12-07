@@ -61,3 +61,6 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
    Here it is. Note the invisible section headings, which you can use to navigate directly to the sections via the Navigator. If you change the section titles in *novelibre* later, they will appear in the navigator after the manuscript has been re-exported. 
 
    ![LibreOffice screenshot](images/wip15.png)
+
+9. You can now delete the source document, as it will be overwritten by the final manuscript document as soon as you export it. 
+   So if you want to keep your source document, it is better to move it elsewhere, into a subfolder or to a zip archive. 
