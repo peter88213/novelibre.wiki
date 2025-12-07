@@ -36,7 +36,7 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
 ---
 
-5. That should complete the preparations. Now let's open novelibre and select **File >> New >> Create from ODT...**
+5. That should complete the preparations. Now let's open *novelibre* and select **File > New > Create from ODT...**
 
    ![LibreOffice screenshot](images/wip08.png)
 
