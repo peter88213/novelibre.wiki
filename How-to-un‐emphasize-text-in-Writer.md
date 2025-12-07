@@ -1,4 +1,4 @@
-As mentioned in the user manual, novelibre converts "hard formatting" (italics and bold) into character styles ("Emphasis" and "Strong emphasis"). However, undoing emphasized text is different from undoing bolding or italicizing.
+As mentioned in the user manual, novelibre converts direct formatting (italics and bold) into character styles ("Emphasis" and "Strong Emphasis"). However, undoing emphasized text is different from undoing bolding or italicizing.
 
 Here is an example for removing the *Strong Emphasis* style from a text passage.
 
