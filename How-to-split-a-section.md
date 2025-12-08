@@ -10,3 +10,9 @@ After reimport to *novelibre*, we see the new section in the project tree. Note 
 
 Now we would like to split up the new section again. We export the document and see the section break we created in the previous *Writer* session. 
 
+![LibreOffice screenshot](images/split_section03.png)
+
+The next section, which we create by splitting, should be indicated by a normal section divider. To do this, we insert a third-level heading. 
+
+![LibreOffice screenshot](images/split_section04.png)
+
