@@ -63,7 +63,14 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
 ---
 
-8. That's it! Now save it...
+8. As we can see, the imported sections have auto-generated section titles.
+   We change them in the section properties. 
+
+   ![novelibre screenshot](images/wip15.png)
+
+---
+
+9. That's it! Now save it...
 
    ![novelibre screenshot](images/wip13.png)
 
@@ -71,11 +78,11 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
    ![novelibre screenshot](images/wip14.png)
 
-   Here it is. Note the invisible section headings, which you can use to navigate directly to the sections via the Navigator. If you change the section titles in *novelibre* later, they will appear in the navigator after the manuscript has been re-exported. 
+   Here it is. Note the invisible section headings, which you can use to navigate directly to the sections via the Navigator.  
 
-   ![LibreOffice screenshot](images/wip15.png)
+   ![LibreOffice screenshot](images/wip16.png)
 
 ---
 
-9. You can now delete the source document, as it will be overwritten by the final manuscript document as soon as you export it. 
+10. You can now delete the source document, as it will be overwritten by the final manuscript document as soon as you export it. 
    So if you want to keep your source document, it is better to move it elsewhere, into a subfolder or to a zip archive. 
