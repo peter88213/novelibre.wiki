@@ -20,4 +20,8 @@ Once again, we import the manuscript into *novelibre*, and once again a section 
 
 ![LibreOffice screenshot](images/split_section05.png)
 
+> [!NOTE]
+> As pointed out in the user guide, you can use the same technique to create new sections as you write your story.
+> Basically, there is no need to import the manuscript with *novelibre* each time you inserted a third or fourth level heading. 
+> Just keep the flow and create as many new sections as you like in your *Writer* session. 
 
