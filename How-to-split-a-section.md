@@ -12,12 +12,12 @@ Now we would like to split up the new section again. We export the document and 
 
 ![LibreOffice screenshot](images/split_section03.png)
 
-Once again, we import the manuscript into *novelibre*, and once again a section is created and the source document is discarded. So we export the project with the new section into a fresh manuscript, and see the new section divider. 
+The next section, which we create by splitting, should be indicated by a normal section divider. To do this, we insert a third-level heading. 
 
 ![LibreOffice screenshot](images/split_section04.png)
 
-
-The next section, which we create by splitting, should be indicated by a normal section divider. To do this, we insert a third-level heading. 
+Once again, we import the manuscript into *novelibre*, and once again a section is created and the source document is discarded. So we export the project with the new section into a fresh manuscript, and see the new section divider. 
 
 ![LibreOffice screenshot](images/split_section05.png)
+
 
