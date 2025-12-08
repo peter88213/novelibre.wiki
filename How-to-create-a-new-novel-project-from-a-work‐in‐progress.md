@@ -2,7 +2,7 @@ Let's assume we have already written an extensive novel manuscript with LibreOff
 
 1. The source document is not initially formatted systematically. In the example, I have used a mixture of different fonts and paragraph formatting to demonstrate this. 
    - It is essential that the ODT document has the name of the *novelibre* novel project.
-   - In addition, as we will see later, I have saved it in a folder reserved for the novel project. 
+   - In addition, as we will see later, I have placed it in a folder reserved for the novel project. 
    - The paragraph style **Heading 2** must be applied to all chapter headings, but not to the title at the top.
    - On the right, in the formatting bar, I restrict the view to the *"Applied Styles"* to see which paragraph styles are used in the document. 
 
