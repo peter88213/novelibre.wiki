@@ -4,7 +4,7 @@ First, we split the section at a point where the flow of reading should not be i
 
 ![LibreOffice screenshot](images/split_section01.png)
 
-After reimport to *novelibre*, we see the new section in the project tree. Note the ticked **Append to previpus section** checkbox in the new section's properties. The Status bar informs us that the manuscript document has been auto-deleted upon import. This is unavoidable because the document structure has changed during import, which in any case requires a newly exported manuscript for further editing. 
+After reimport to *novelibre*, we see the new section in the project tree. Note the ticked **Append to previous section** checkbox in the new section's properties. The Status bar informs us that the manuscript document has been auto-deleted upon import. This is unavoidable because the document structure has changed during import, which in any case requires a newly exported manuscript for further editing. 
 
 ![novelibre screenshot](images/split_section02.png)
 
