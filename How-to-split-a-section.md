@@ -19,5 +19,5 @@ Once again, we import the manuscript into *novelibre*, and once again a section 
 
 The next section, which we create by splitting, should be indicated by a normal section divider. To do this, we insert a third-level heading. 
 
-![LibreOffice screenshot](images/split_section04.png)
+![LibreOffice screenshot](images/split_section05.png)
 
