@@ -1,0 +1,12 @@
+Let's assume we have a fairly large section that should be split up to provide a better overview of the plot. We do this in the manuscript document using LibreOffice *Writer*. 
+
+First, we split the section at a point where the flow of reading should not be interrupted. This means we create a new section that is appended to the existing one. To do this, we simply insert a fourth-level heading. 
+
+![LibreOffice screenshot](images/split_section01.png)
+
+After reimport to *novelibre*, we see the new section in the project tree. Note the ticked **Append to previpus section** checkbox in the new section's properties. The Status bar informs us that the manuscript document has been auto-deleted upon import. This is unavoidable because the document structure has changed during import, which in any case requires a newly exported manuscript for further editing. 
+
+![novelibre screenshot](images/split_section02.png)
+
+Now we would like to split up the new section again. We export the document and see the section break we created in the previous *Writer* session. 
+
