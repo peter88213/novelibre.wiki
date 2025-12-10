@@ -40,7 +40,14 @@ It is essential that we have prepared the text to be imported accordingly.
 
 7. Done. The chapters have been renumbered, and everything is at the right place. 
 
-   ![novelibre screenshot](images/insert_chapter06.png)
+   ![novelibre screenshot](images/insert_chapter07.png)
 
+8. The new sections have the descriptions we initially appended to the headings. 
+   Please note, however, that *novelibre* precedes section descriptions with exclamation marks 
+   in brackets if they belong to split sections. 
+   This is an indication that the descriptions may need to be adjusted. 
+   In our case, we can simply delete the markers. 
+
+   ![novelibre screenshot](images/insert_chapter08.png)
 
    
