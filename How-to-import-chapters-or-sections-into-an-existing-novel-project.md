@@ -1,0 +1,3 @@
+Let's say we have an extensive novel project, and want to incorporate an entire part consisting of chapters or multiple sections that have been written "outside" the project. 
+
+To not have to create each section individually in *novelibre*, we use the technique of splitting existing sections, i.e., we go to the section in the manuscript after which the new text is to be inserted. Then we copy this new text into the document via the clipboard. It is essential that we have prepared the text to be imported accordingly. 
