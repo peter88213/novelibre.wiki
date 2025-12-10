@@ -38,7 +38,7 @@ It is essential that we have prepared the text to be imported accordingly.
 
    ![novelibre screenshot](images/insert_chapter06.png)
 
-7. Done. The chapters have been renumbered, and everything is at the right place. 
+7. Done. The chapters have been renumbered, and everything is in its right place. 
 
    ![novelibre screenshot](images/insert_chapter07.png)
 
