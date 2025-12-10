@@ -45,7 +45,8 @@ It is essential that we have prepared the text to be imported accordingly.
 8. The new sections have the descriptions we initially appended to the headings. 
    Please note, however, that *novelibre* precedes section descriptions with exclamation marks 
    in brackets if they belong to split sections. 
-   This is an indication that the descriptions may need to be adjusted. 
+   This is an indication that the descriptions may no longer fit to the initial section structure, 
+   and need to be updated. 
    In our case, we can simply delete the markers. 
 
    ![novelibre screenshot](images/insert_chapter08.png)
