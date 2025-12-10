@@ -7,7 +7,7 @@ the new text is to be inserted. Then we copy this new text into the document via
 It is essential that we have prepared the text to be imported accordingly. 
 
 1. Here is a sample project with a length of approximately 75,000 words. 
-   It is not complete, because another chapter with several sections is to be inserted 
+   It is not complete--another chapter with four new sections is to be inserted 
    between the sixth and seventh chapters. 
    
    ![novelibre screenshot](images/insert_chapter01.png)
