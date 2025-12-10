@@ -40,7 +40,7 @@ It is essential that we have prepared the text to be imported accordingly.
 
 7. Done. The chapters have been renumbered, and everything is at the right place. 
 
-   ![novelibre screenshot](images/insert_chapter06.png)
+   ![novelibre screenshot](images/insert_chapter07.png)
 
 
    
