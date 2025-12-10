@@ -10,5 +10,5 @@ This is the right place to suggest best practices. Feel free to contribute.
 - ### [How to un‐emphasize text in *Writer*](How-to-un‐emphasize-text-in-Writer)
 - ### [How to change the manuscript font](How-to-change-the-manuscript-font)
 - ### [How to change the look of "Strong emphasis" in LibreOffice *Writer*](How-to-change-the-look-of-Strong-emphasis-in-LibreOffice-Writer)
-- ### [How to import chapters or sections into an existing novel project](How-to-import-chapters-or-sections-into-an-existing-novel-project.md)
+- ### [How to import chapters or sections into an existing novel project](How-to-import-chapters-or-sections-into-an-existing-novel-project)
 
