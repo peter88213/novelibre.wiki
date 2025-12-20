@@ -1,26 +1,26 @@
 *novelibre* organizes the plot of your novel section by section. However, many writers are used to thinking of their text chapter by chapter. If you prefer this, you can do so quite easily by assigning each chapter only one section that fully represents that chapter. While writing, you don't even have to worry about creating new sections; instead, simply create the chapters by inserting second-level headings. *novelibre* then automatically creates the necessary sections, as shown in the following example. 
 
-1. In order to get a manuscript to edit, you have to create one chapter and one section. 
+In order to get a manuscript to edit, you have to create one chapter and one section. 
    
-   ![novelibre screenshot](images/chapters00.png) 
+![novelibre screenshot](images/chapters00.png) 
 
-2. Once the minimum requirements are met, create the manuscript. The frame shows the empty section. The following takes place within this frame. 
+Once the minimum requirements are met, create the manuscript. The frame shows the empty section. The following takes place within this frame. 
 
-   ![LibreOffice Writer screenshot](images/chapters01.png) 
+![LibreOffice Writer screenshot](images/chapters01.png) 
 
-3. So stay in the last section and write your text. Start new chapters as usual by inserting a second-level heading. 
+So stay in the last section and write your text. Start new chapters as usual by inserting a second-level heading. 
 
-   ![LibreOffice Writer screenshot](images/chapters02.png) 
+![LibreOffice Writer screenshot](images/chapters02.png) 
 
-   > [!NOTE]
-   > If you have set up your project so that the chapters are numbered automatically, it doesn't really matter what the headings say.
-   > Theoretically, they could even be left blank.
+> [!NOTE]
+> If you have set up your project so that the chapters are numbered automatically, it doesn't really matter what the headings say.
+> Theoretically, they could even be left blank.
    
-4. After *novelibre* has reimported the manuscript, you will see the new chapters, including the automatically generated sections. 
+After *novelibre* has reimported the manuscript, you will see the new chapters, including the automatically generated sections. 
 
-   ![novelibre screenshot](images/chapters03.png) 
+![novelibre screenshot](images/chapters03.png) 
    
-5. Now give each section a title that briefly summarizes the respective chapter. 
+Now give each section a title that briefly summarizes the respective chapter. 
    
-   ![novelibre screenshot](images/chapters04.png) 
+![novelibre screenshot](images/chapters04.png) 
    
