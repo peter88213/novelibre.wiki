@@ -4,7 +4,7 @@ In order to get a manuscript to edit, you have to create one chapter and one sec
    
 ![novelibre screenshot](images/chapters00.png) 
 
-Once the minimum requirements are met, create the manuscript. The frame shows the empty section. The following takes place within this frame. 
+Once the minimum requirements are met, export the manuscript. The frame shows the empty section. The following takes place within this frame. 
 
 ![LibreOffice Writer screenshot](images/chapters01.png) 
 
