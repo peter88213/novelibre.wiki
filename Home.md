@@ -5,8 +5,8 @@ This is the right place to suggest best practices. Feel free to contribute.
 ## Tutorials
 
 - ### [How to create a new novel project from a work-in-progress](How-to-create-a-new-novel-project-from-a-work‐in‐progress)
-- ### [How to write chapter by chapter in the traditional way](How-to-write-chapter-by-chapter-in-the-traditional-way)
 - ### [How to split a section](How-to-split-a-section)
+- ### [How to write chapter by chapter in the traditional way](How-to-write-chapter-by-chapter-in-the-traditional-way)
 - ### [How to set up a subheading for use within sections](How-to-set-up-a-subheading-for-use-within-sections)
 - ### [How to un‐emphasize text in *Writer*](How-to-un‐emphasize-text-in-Writer)
 - ### [How to change the manuscript font](How-to-change-the-manuscript-font)
