@@ -23,4 +23,8 @@ After *novelibre* has reimported the manuscript, you will see the new chapters, 
 Now give each section a title that briefly summarizes the respective chapter. 
    
 ![novelibre screenshot](images/chapters04.png) 
+
+After you have exported the manuscript again, you will see the new sections in *Writer*. Continue writing within the last section frame. 
+
+![LibreOffice Writer screenshot](images/chapters05.png) 
    
