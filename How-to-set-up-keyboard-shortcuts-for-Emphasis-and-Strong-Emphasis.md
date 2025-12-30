@@ -31,6 +31,6 @@ However, if you rather want to use keyboard shortcuts like `Ctrl`-`I` and `Ctrl`
 > [!NOTE]
 > When e.g. typing emphasized text, you cannot go back to normal text by pressing `Ctrl`-`I` again, as this would work with italics. 
 > - With **OpenOffice Writer**, press `Ctrl`-`M` instead.
-> - With **LibreOffice Writer**, you may want to assign another key shortcut for **No Character Style**. For this, you can override another key shortcut you don't use frequently, such as `Ctrl`-`J` for justifying, which takes no effect with *novelibre*.
+> - With **LibreOffice Writer**, you may want to assign another key shortcut for **No Character Style**. For this, you can override a key shortcut you don't use frequently, such as `Ctrl`-`J` for justifying, which takes no effect with *novelibre*.
 >   
 >   ![LibreOffice Writer screenshot](images/shortcut03.png)
